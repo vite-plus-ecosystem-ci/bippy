@@ -4,3 +4,20 @@ packages:
   - "packages/*"
   - "packages/bippy/tests/e2e"
   - "packages/bippy/tests/fixtures/*"
+overrides:
+  react: ^19.3.0
+  react-dom: ^19.3.0
+  vite@*: "catalog:"
+  vitest@*: "catalog:"
+patchedDependencies:
+  react-devtools-core@8.0.0: patches/react-devtools-core@8.0.0.patch
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  vitest: 5.1.2
+  vite-plus: 0.0.0-commit.190ba127c73fc0ed47e8a6cf02f5861ca93054f7
+  "@vitest/coverage-istanbul": 5.1.2
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
